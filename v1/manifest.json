@@ -1,9 +1,9 @@
 {
   "format": 1,
   "season": "B26",
-  "entries": 8780,
-  "length": 137325,
-  "sha256": "a916d4b8f9f88d70a8e7b631028639a3dfc75a6c9e3b77b7249df6eee6e0f2ba",
-  "source_modified": "2026-10-31T13:18:27Z",
+  "entries": 8675,
+  "length": 135841,
+  "sha256": "8851e4ffdb5ba8de90c984c7b28f5ccc89089aa2e7462ff51affe3a2c6defbeb",
+  "source_modified": "2026-12-05T16:49:26Z",
   "csv": "eibi/sked-b26.csv"
 }
